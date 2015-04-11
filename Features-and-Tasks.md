@@ -1,14 +1,19 @@
-Tasks
------
+## Draft Task List
+
+The tasks are big-ticket items that need to be completed for the site to function properly
+
+0. ~~Set up basic multi-page meteor framework. ~~ MPU
 1. Design/setup database for keeping track of groceries (inventory system)
 2. Design/setup database for keeping track of recipes
 3. Design user interface (pages)
 4. Design the 'intelligence' feature: food suggestions, etc
 5. Populate test-database with recipes and groceries
 6. Set up testing framework
+7. Design the look of the site (css + html)
 
-Features
----------
+## Draft Feature List
+This is a list of features that we may or may not implement on our Recipe Playlist. 
+
 1. Timing feature
     1. How long does it take to make a recipe
     2. How long did it take me to make a recipe (how many people)
