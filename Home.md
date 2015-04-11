@@ -4,6 +4,7 @@ The planned features are [here](https://github.com/uvcodebase/RecipePlaylist/wik
 For the initial feature brainstorm, see [here](https://github.com/uvcodebase/docs/wiki/2015-04-01-Agenda).
 
 For developer resources and workflow, see the [Developer Page](https://github.com/uvcodebase/RecipePlaylist/wiki/Developer)
+
 For help on using git go to the [Git Workflow Page](https://github.com/uvcodebase/docs/wiki/Git-Workflow)
 
 
