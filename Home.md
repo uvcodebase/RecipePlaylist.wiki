@@ -1,47 +1,10 @@
 Welcome to the Recipe Playlist wiki!
 
-For the initial feature brainstorm, see [here](https://github.com/uvcodebase/docs/wiki/2015-04-01-Agenda)
+The planned features are [here](https://github.com/uvcodebase/RecipePlaylist/wiki/Features-and-Tasks).
+For the initial feature brainstorm, see [here](https://github.com/uvcodebase/docs/wiki/2015-04-01-Agenda).
+
+For developer resources and workflow, see the [Developer Page](https://github.com/uvcodebase/RecipePlaylist/wiki/Developer)
+For help on using git go to the [Git Workflow Page](https://github.com/uvcodebase/docs/wiki/Git-Workflow)
 
 
 
-Tasks
------
-1. Design/setup database for keeping track of groceries (inventory system)
-2. Design/setup database for keeping track of recipes
-3. Design user interface (pages)
-4. Design the 'intelligence' feature: food suggestions, etc
-5. Populate test-database with recipes and groceries
-6. Set up testing framework
-
-Features
----------
-1. Timing feature
-    1. How long does it take to make a recipe
-    2. How long did it take me to make a recipe (how many people)
-    3. Suggestion on how to improve efficiency
-2. Combinations feature (which ingredients go together)
-3. Recipe input feature/page/interface/api
-4. Modification feature (keep track of modifications to recipes) 
-    1. Gluten free transform
-    2. Substitutions 
-    3. Keep track of satisfaction with modifications
-5. Print recipe feature
-6. Print grocery list feature
-7. Meal planning feature (select recipes for the week)
-8. History feature (keep track of previous meals)
-9. Social media feature (post recipes/meal-plan on facebook)
-10. Cookbook composition feature
-11. AutoBloggin feature
-12. Add pictures to recipe feature
-13. Calorie count feature
-14. Nutrition breakout feature
-15. Healthy reminders feature
-16. Statistics plotting feature
-17. Routine Feature
-    1. Reminds when to start cooking dinner
-    2. Reminds to choose meal
-    3. Email proposed dinner
-18. Inventory Feature
-    1. Keep track of on-hand ingredients based on meals made 
-    2. Scan/take picture of grocery receipt -- add to inventory
-19. Gardening feature: help with planning garden around eating habits
