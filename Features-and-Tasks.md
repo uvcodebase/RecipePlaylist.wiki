@@ -2,7 +2,7 @@
 
 The tasks are big-ticket items that need to be completed for the site to function properly
 
-0. ~~Set up basic multi-page meteor framework. ~~ MPU
+0. ~~Set up basic multi-page meteor framework.~~ MPU
 1. Design/setup database for keeping track of groceries (inventory system)
 2. Design/setup database for keeping track of recipes
 3. Design user interface (pages)
