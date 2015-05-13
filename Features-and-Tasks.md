@@ -44,3 +44,4 @@ This is a list of features that we may or may not implement on our Recipe Playli
     1. Keep track of on-hand ingredients based on meals made 
     2. Scan/take picture of grocery receipt -- add to inventory
 19. Gardening feature: help with planning garden around eating habits
+20. Offline Feature -- can use the app offline
