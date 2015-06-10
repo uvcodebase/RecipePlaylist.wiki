@@ -2,7 +2,7 @@ Ingredients
 
 Recipes
   - List of ingredient
-```JSON
+```Javascript
 recipe:{
 		ingredients:[
 			{
@@ -31,7 +31,7 @@ recipe:{
 				"elapsed_time":10,
 			},
 			{
-				"direction":"Grind bird bones with a mortal and pestil",
+				"direction":"Grind bird bones with a mortal and pestile",
 				"elapsed_time":10,
 			},
 			
