@@ -6,7 +6,7 @@ Recipes
 recipe:{
 	title:"Grandma's Bird Bread",
 	description:"My grandmother made the best bird bread that anyone ever had. This is her family heritage recipe",
-	"categories":["bread","desert"],
+	categories:["bread","desert"],
 	ingredients:[
 		{
 			"idn":"egg",//egg
