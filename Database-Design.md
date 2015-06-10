@@ -9,7 +9,7 @@ recipe:{
 			"idn":"egg",//egg
 			"quantity":20,
 			"unit":"singular",
-                        //how to do singular items vs grams, ounces, cups, etc. "each?"
+			//how to do singular items vs grams, ounces, cups, etc. "each?"
 		},
 		{
 			"idn":"flour",//flour
