@@ -2,8 +2,7 @@ Ingredients
 
 Recipes
   - List of ingredient
-
-`
+```JSON
 recipe:{
 		ingredients:[
 			{
@@ -46,4 +45,4 @@ recipe:{
 		name:"Egg",
 		//Some kind of per base value caloric information?
 	}
-`
+```
