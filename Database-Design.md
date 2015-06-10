@@ -6,6 +6,7 @@ Recipes
 recipe:{
 	title:"Grandma's Bird Bread",
 	description:"My grandmother made the best bird bread that anyone ever had. This is her family heritage recipe",
+	"categories":["bread","desert"],
 	ingredients:[
 		{
 			"idn":"egg",//egg
@@ -37,6 +38,10 @@ recipe:{
 			"direction":"Grind {'bird bones'} with a mortar and pestle",
 			"elapsed_time":10,
 		},
+		{
+			"direction":"Bake in a wood fired oven at 500 degrees for 50 minutes",
+			"elapsed_time":50,
+		}
 		
 	],	
 }
