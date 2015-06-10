@@ -43,8 +43,9 @@ recipe:{
 //If an ingredient is not listed, do we let people add their own, 
     //like meta tags? does that break the idea of caloric information?
 ingredient_material:{
-	id:1,
+	idn:"egg",
 	name:"Egg",
+	description:"It comes from a chicken. Usually",
 	//Some kind of per base value caloric information?
 }
 ```
