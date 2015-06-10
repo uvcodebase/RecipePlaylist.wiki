@@ -4,6 +4,8 @@ Recipes
   - List of ingredient
 ```Javascript
 recipe:{
+	title:"Grandma's Bird Bread",
+	description:"My grandmother made the best bird bread that anyone ever had. This is her family heritage recipe",
 	ingredients:[
 		{
 			"idn":"egg",//egg
