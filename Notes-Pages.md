@@ -15,6 +15,8 @@ Search by type of foods
 - desserts
 - time to cook
 - calories
+- source of food
+- setting you eat it
 
 Can use some of these to help add classification recipes
 
