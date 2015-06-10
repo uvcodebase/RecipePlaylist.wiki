@@ -1,0 +1,1 @@
+How to deal with Typos as people add their own stuff and DB is not enforcing required fields
