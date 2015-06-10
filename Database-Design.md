@@ -23,15 +23,15 @@ recipe:{
 		],
 		directions:[
 			{
-				"direction":"Crack {1} (eggs) in a large bowl, shells and all, and whisk while cackaling loudly.",
+				"direction":"Crack {"egg"} in a large bowl, shells and all, and whisk while cackaling loudly.",
 				"elapsed_time":30,
 			},
 			{
-				"direction":"Slowly stir in {2} (flour), mix until smooth",
+				"direction":"Slowly stir in {"flour"}, mix until smooth",
 				"elapsed_time":10,
 			},
 			{
-				"direction":"Grind bird bones with a mortal and pestile",
+				"direction":"Grind {"bird bones"} with a mortal and pestile",
 				"elapsed_time":10,
 			},
 			
