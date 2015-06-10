@@ -12,12 +12,12 @@ recipe:{
                         //how to do singular items vs grams, ounces, cups, etc. "each?"
 		},
 		{
-			"idn":2,//flour
+			"idn":"flour",//flour
 			"quantity":4,
 			"unit":"cups",
 		},
 		{
-			"id":666,//bird bones
+			"idn":"bird bones",//bird bones
 			"quantity":13,
 			"unit":"tsp",
 		},
