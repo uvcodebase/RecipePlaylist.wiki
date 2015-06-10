@@ -5,3 +5,17 @@ How to deal with small modifications that probably don't matter but people might
 
 Edge Cases:
 butter: melted & regular in the same recipe
+
+Figure out flow
+- list of ingredients and recipes before figuring out search tool for recipe playlist
+
+Search by type of foods 
+- pies
+- cupcakes
+- desserts
+- time to cook
+- calories
+
+Can use some of these to help add classification recipes
+
+Create taxonomy of food / recipes
