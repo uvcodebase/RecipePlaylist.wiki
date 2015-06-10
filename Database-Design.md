@@ -32,7 +32,7 @@ recipe:{
 			"elapsed_time":10,
 		},
 		{
-			"direction":"Grind {'bird bones'} with a mortal and pestile",
+			"direction":"Grind {'bird bones'} with a mortar and pestle",
 			"elapsed_time":10,
 		},
 		
