@@ -7,6 +7,6 @@ For developer resources and workflow, see the [Developer Page](https://github.co
 
 For help on using git go to the [Git Workflow Page](https://github.com/uvcodebase/docs/wiki/Git-Workflow)
 
-Want to jump in? Here's our [todo list] 
+Want to jump in? Here's our detailed [todo list] 
 
 
