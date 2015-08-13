@@ -5,7 +5,8 @@ Recipes
 ```Javascript
 recipe:{
 	title:"Grandma's Bird Bread",
-	description:"My grandmother made the best bird bread that anyone ever had. This is her family heritage recipe",
+        servings: 5
+	summary:"My grandmother made the best bird bread that anyone ever had. This is her family heritage recipe",
 	categories:["bread","desert"],
 	ingredients:[
 		{
@@ -13,26 +14,36 @@ recipe:{
 			"quantity":20,
 			"unit":"singular",
 			//how to do singular items vs grams, ounces, cups, etc. "each?"
+                        "type" : raw ingredient
 		},
 		{
 			"idn":"flour",//flour
 			"quantity":4,
 			"unit":"cups",
+                        "type" : raw ingredient
 		},
 		{
 			"idn":"bird bones",//bird bones
 			"quantity":13,
 			"unit":"tsp",
+                        "type" : raw ingredient
 		},
+                {
+                        "idn" : "Grandma's cookies",
+                        "quantity" : 1,
+                        "unit" : 4 servings
+                        "type" : recipe
+                }
 	],
-	directions:[
+	instructions:[
 		{
-			"direction":"Crack {'egg'} in a large bowl, shells and all, and whisk while cackaling loudly.",
+			"instruction":"Crack {'egg'} in a large bowl, shells and all, and whisk while cackling loudly.",
 			"elapsed_time":30,
 		},
 		{
-			"direction":"Slowly stir in {'flour'}, mix until smooth",
+			"instruction":"Slowly stir in {'flour'}, mix until smooth",
 			"elapsed_time":10,
+                        "picture" : picture Object
 		},
 		{
 			"direction":"Grind {'bird bones'} with a mortar and pestle",
@@ -44,6 +55,7 @@ recipe:{
 		}
 		
 	],	
+        pictures : [{file: "delicious.jpg", caption: "This is delicious"}]
 }
 
 
