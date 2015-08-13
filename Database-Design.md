@@ -46,11 +46,11 @@ recipe:{
                         "picture" : picture Object
 		},
 		{
-			"direction":"Grind {'bird bones'} with a mortar and pestle",
+			"instruction":"Grind {'bird bones'} with a mortar and pestle",
 			"elapsed_time":10,
 		},
 		{
-			"direction":"Bake in a wood fired oven at 500 degrees for 50 minutes",
+			"instruction":"Bake in a wood fired oven at 500 degrees for 50 minutes",
 			"elapsed_time":50,
 		}
 		
