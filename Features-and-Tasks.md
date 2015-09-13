@@ -3,13 +3,21 @@
 The tasks are big-ticket items that need to be completed for the site to function properly
 
 0. ~~Set up basic multi-page meteor framework.~~ MPU
-1. Design/setup database for keeping track of groceries (inventory system)
-2. Design/setup database for keeping track of recipes
-3. Design user interface (pages)
+1. ~~Design/setup database for keeping track of groceries (inventory system)~~ See [here](https://github.com/uvcodebase/RecipePlaylist/wiki/Database-Design)
+2. ~~Design/setup database for keeping track of recipes~~ (see same page as above)
+3. Design user interface (pages), to get started see [here](https://github.com/uvcodebase/demos/tree/master/MeteorTemplates)
+   1. Make a page for displaying a recipe
+   2. Make a page for displaying an ingredient
+   3. Make a form to upload a recipe (perhaps using [aldeed:autoform](https://github.com/aldeed/meteor-autoform) and  [aldeed:collection2](https://github.com/aldeed/meteor-collection2))
+   4. Make a form to upload an ingredient (also perhaps using the package mentioned in the previous item)
+   5. Make a simple report page to list the number of recipes and number of ingredients in the database
+   6. Make a simple report page to list the number of time a chosen ingredient is used in a recipe
 4. Design the 'intelligence' feature: food suggestions, etc
-5. Populate test-database with recipes and groceries
+5. Populate test-database with ~~recipes~~ and groceries
+   * To get started see [here](https://github.com/uvcodebase/demos/tree/master/MongoDBDemo)
 6. Set up testing framework
 7. Design the look of the site (css + html)
+8. Write a utility/function to do unit conversions in Javascript
 
 ## Draft Feature List
 This is a list of features that we may or may not implement on our Recipe Playlist. 
